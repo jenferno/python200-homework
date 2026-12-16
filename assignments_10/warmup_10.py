@@ -98,6 +98,9 @@ ALTERNATIVE_SYSTEM_PROMPT = (
     'easy to understand. Explain why the recommended clothing is' 
     'appropriate for the given weather conditions. Do not make' 
     'assumptions about the weather beyond the information provided.'
+    'Write exactly in two sentences. The first sentence states the weather'
+    'conditions. The second sentence gives suggestions on what to wear.'
+    'Be clear, straight to the point, and practical.'
 )
 
 # # The validation logic should be updated to ensure that the API response
