@@ -9,7 +9,7 @@ from prefect import task, flow
 
 from models.classifier import WeatherClassifier
 
-# Video : 
+# Video : https://youtu.be/cK6N11mDhYA
 
 # Configuration
 
